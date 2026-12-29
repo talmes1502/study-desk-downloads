@@ -1,1 +1,18 @@
-{"version":null,"platforms":{}}
+{
+  "version": "0.2.0",
+  "release_url": "https://github.com/talmes1502/study-desk-downloads/releases/tag/v0.2.0",
+  "platforms": {
+    "macos-arm64": {
+      "filename": "Talmes1502.StudyDesk-macos-arm64-Setup.pkg",
+      "size": 442620434,
+      "format": "pkg",
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.0/Talmes1502.StudyDesk-macos-arm64-Setup.pkg"
+    },
+    "macos-x64": {
+      "filename": "Talmes1502.StudyDesk-macos-x64-Setup.pkg",
+      "size": 465246933,
+      "format": "pkg",
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.0/Talmes1502.StudyDesk-macos-x64-Setup.pkg"
+    }
+  }
+}
