@@ -13,6 +13,12 @@
       "size": 465246933,
       "format": "pkg",
       "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.0/Talmes1502.StudyDesk-macos-x64-Setup.pkg"
+    },
+    "windows-x64": {
+      "filename": "Talmes1502.StudyDesk-windows-x64-Setup.exe",
+      "size": 555808775,
+      "format": "exe",
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.0/Talmes1502.StudyDesk-windows-x64-Setup.exe"
     }
   }
 }
