@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest a useful improvement to Study Desk.
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Tell us what would make studying easier. Requests are public; leave out passwords, API keys and private course files."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or difficulty, rather than just naming a feature.
+      placeholder: "When I study…, I currently have to…"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would a useful solution look like?
+      description: A simple example is enough. No technical proposal needed.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Your computer
+      options:
+        - Mac — Apple silicon
+        - Mac — Intel
+        - Windows
+        - Other / not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this come up?
+      options:
+        - Every study session
+        - A few times a week
+        - Occasionally
+        - A future idea
+  - type: textarea
+    id: context
+    attributes:
+      label: Examples or screenshots (optional)
+      description: Remove personal information before attaching a screenshot.

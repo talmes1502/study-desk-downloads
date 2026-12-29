@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Study Desk brings your Moodle courses, source files, notes and study tools together in a private desktop app.">
+  <meta name="theme-color" content="#245e4b">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Study Desk — Your semester, in one place.</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="navigation wrap">
+    <a class="brand" href="./" aria-label="Study Desk home"><img src="icon.svg" width="34" height="34" alt="">Study Desk</a>
+    <nav aria-label="Main navigation"><a href="#how-it-works">How it works</a><a href="#requests">Feature requests</a><a class="nav-download" href="#download">Download <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> A little less admin. A lot more learning.</p>
+        <h1>Your semester.<br><em>In one place.</em></h1>
+        <p class="intro">Courses, slides, notes and a clearer plan for the week. Bring them together in a study space that lives on your computer.</p>
+        <div class="hero-actions"><a class="button primary" href="#download">Get Study Desk <span aria-hidden="true">↓</span></a><a class="text-link" href="#how-it-works">Take a look <span aria-hidden="true">↗</span></a></div>
+        <p class="fine">Free to download · Your own Moodle &amp; model · Automatic app updates</p>
+      </div>
+      <div class="preview" aria-label="Illustrative Study Desk preview">
+        <div class="preview-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>YOUR STUDY SPACE</span><span aria-hidden="true">↗</span></div>
+        <div class="preview-body">
+          <aside class="preview-sidebar" aria-hidden="true"><span class="mini-logo">▥</span><span class="selected">⌂</span><span>▤</span><span>✧</span><span class="preview-avatar">S</span></aside>
+          <div class="preview-content">
+            <div class="preview-heading"><div><p class="preview-kicker">ONE THING AT A TIME</p><h2>This week</h2></div><span class="small-pill">Your plan</span></div>
+            <div class="preview-task"><span class="task-box checked" aria-hidden="true">✓</span><div><strong>Review sampling distributions</strong><span>Statistics · Lecture notes</span></div><span class="task-date">Today</span></div>
+            <div class="preview-task"><span class="task-box" aria-hidden="true"></span><div><strong>Work through this week’s practice</strong><span>Operations · Practice set</span></div><span class="task-date">Next</span></div>
+            <div class="preview-task"><span class="task-box" aria-hidden="true"></span><div><strong>Bring your class notes together</strong><span>Marketing · Personal summary</span></div><span class="task-date">Later</span></div>
+            <p class="library-label">PICK UP WHERE YOU LEFT OFF</p>
+            <div class="mini-courses"><div class="mini-course"><span class="course-icon blue">▥</span><strong>Statistics</strong><span>Slides &amp; practice</span><span class="mini-link">Open course ↗</span></div><div class="mini-course"><span class="course-icon amber">▤</span><strong>Operations</strong><span>Sources &amp; notes</span><span class="mini-link">Open course ↗</span></div></div>
+          </div>
+        </div>
+        <p class="preview-caption">Illustrative preview · Your installation starts with your own courses.</p>
+      </div>
+    </section>
+
+    <div class="principles wrap" aria-label="Key benefits"><span><b>01</b> Your courses, organized</span><span><b>02</b> Your notes, kept safe</span><span><b>03</b> Your choice of AI</span></div>
+
+    <section class="section wrap" id="how-it-works">
+      <div class="section-heading"><p class="eyebrow">LESS TAB-HOPPING</p><h2>A desk for the way<br>you actually study.</h2><p>Keep the material. Find what matters. Get back to learning.</p></div>
+      <div class="features">
+        <article><span class="feature-icon">▤</span><h3>Find the right material</h3><p>Connect Moodle or upload your files. Keep originals, searchable text and course links together.</p></article>
+        <article><span class="feature-icon">✎</span><h3>Make your notes go further</h3><p>Add personal summaries, link them to presentations and create enriched drafts while keeping the original.</p></article>
+        <article><span class="feature-icon">✧</span><h3>Study with your own model</h3><p>Ask questions using matching course sources. Choose your provider or set up a free local model with Ollama.</p></article>
+        <article><span class="feature-icon">↻</span><h3>Keep the week in view</h3><p>See saved tasks and dates, and prepare a weekly pack. Renew your Moodle session whenever your institution requires it.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="wrap">
+        <div class="download-heading"><div><p class="eyebrow">MAKE SOME ROOM TO THINK</p><h2>Your desk is ready<br>when you are.</h2></div><p>Download the app for your computer.<br>No Git, Python or developer setup.</p></div>
+        <p class="release-status" id="release-status" role="status">Loading available downloads…</p>
+        <div class="download-grid">
+          <article class="download-card featured"><span class="platform-mark" aria-hidden="true">⌘</span><h3>Mac · Apple silicon</h3><p>M-series chip · macOS 14 or newer.</p><a class="button primary download-button" data-target="macos-arm64" aria-disabled="true">Preparing download</a><span class="download-note" data-note="macos-arm64">macOS installer</span></article>
+          <article class="download-card"><span class="platform-mark" aria-hidden="true">⌘</span><h3>Mac · Intel</h3><p>Intel processor · macOS 13 or newer.</p><a class="button secondary download-button" data-target="macos-x64" aria-disabled="true">Preparing download</a><span class="download-note" data-note="macos-x64">macOS installer</span></article>
+          <article class="download-card"><span class="platform-mark windows-mark" aria-hidden="true">⊞</span><h3>Windows</h3><p>For Windows 10 or 11 on an x64 PC.</p><a class="button secondary download-button" data-target="windows-x64" aria-disabled="true">Preparing download</a><span class="download-note" data-note="windows-x64">Windows installer</span></article>
+        </div>
+        <p class="download-footnote">Not sure which Mac you have? Apple menu → About This Mac → look for “Chip” or “Processor”. <a href="https://github.com/talmes1502/study-desk-downloads/releases" id="all-releases">All releases &amp; checksums ↗</a></p>
+        <noscript><p>JavaScript is optional. <a href="https://github.com/talmes1502/study-desk-downloads/releases/latest">Find the current installers on GitHub Releases.</a></p></noscript>
+        <div class="setup-steps"><article><b>1</b><div><h3>Install &amp; open</h3><p>Run the downloaded installer. It includes the app runtime and Moodle browser support.</p></div></article><article><b>2</b><div><h3>Make it yours</h3><p>Connect Moodle privately, choose your courses and set up a cloud or local model.</p></div></article><article><b>3</b><div><h3>Keep learning</h3><p>Updates are checked as the app opens. Close Study Desk to finish a session; your notes stay saved.</p></div></article></div>
+      </div>
+    </section>
+
+    <section class="section wrap requests" id="requests">
+      <div><p class="eyebrow">WHAT WOULD MAKE THIS MORE USEFUL?</p><h2>A better study tool<br>starts with your idea.</h2><p>Tell us what gets in your way and what you’d like Study Desk to do. Requests have a public place for discussion and progress.</p><div class="request-actions"><a class="button primary" href="https://github.com/talmes1502/study-desk-downloads/issues/new?template=feature_request.yml">Request a feature <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/talmes1502/study-desk-downloads/issues">Browse requests ↗</a></div><p class="fine">A GitHub account is needed to submit. Requests are public—leave out private course files, passwords and API keys.</p></div>
+      <aside class="request-example"><span class="issue-tag">FEATURE REQUEST</span><h3>“I wish I could…”</h3><ol><li><strong>The problem</strong><span>What are you trying to get done?</span></li><li><strong>Your idea</strong><span>What would a useful solution look like?</span></li><li><strong>A little context</strong><span>Your platform, examples or screenshots.</span></li></ol><p>No technical proposal needed.</p></aside>
+    </section>
+
+    <section class="faq section wrap" id="privacy"><div><p class="eyebrow">A FEW USEFUL DETAILS</p><h2>Before you settle in.</h2></div><div class="faq-list">
+      <details><summary>Where are my files and credentials stored?</summary><p>Sources, indexes, notes and history are stored in a private folder on your computer. Moodle browser sessions stay there too. API keys and Moodle tokens are held in the app server’s memory; you may need to enter them again after quitting. The download site does not collect them.</p></details>
+      <details><summary>Do I need a paid AI account?</summary><p>No model is needed to browse and organize saved material. AI answers and enrichment need a model connection. You can use a local Ollama model or your own cloud provider. Cloud calls can incur provider charges; local models use your computer’s resources.</p></details>
+      <details><summary>How do automatic updates work?</summary><p>The installed app uses the open-source Velopack updater and public GitHub Releases. It checks for the correct platform’s updates before opening a new session. An already-running workspace is reused. If an update check fails, the installed app remains available. Your study data is stored separately from the app installation.</p></details>
+      <details><summary>What if macOS or Windows shows a warning?</summary><p>These first builds are not yet signed with an Apple Developer ID or a Windows publisher certificate. Your operating system may ask you to approve opening them. On macOS, after an attempted open, use System Settings → Privacy &amp; Security → Open Anyway if offered. Follow your computer’s security policy; do not disable system protection. Signed installers are planned.</p></details>
+      <details><summary>Does everything from Moodle import automatically?</summary><p>The app imports supported downloadable materials and reports gaps. Dynamic quizzes, submission status and some recordings are not imported by the browser connector. Confirm current deadlines and final exam instructions in Moodle. Your institution can expire a session and require private sign-in again.</p></details>
+      <details><summary>What leaves my computer when I use AI?</summary><p>When you choose a cloud model, your question and selected permitted excerpts are sent to that provider. A local Ollama model keeps generation local. AI-generated summaries and citations should be checked against the original material.</p></details>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./"><img src="icon.svg" width="27" height="27" alt="">Study Desk</a><p>A calmer place for your coursework.</p><div><a href="#privacy">Privacy &amp; details</a><a href="https://github.com/talmes1502/study-desk-downloads/releases">Releases</a><a href="https://github.com/talmes1502/study-desk-downloads/issues/new?template=bug_report.yml">Report a problem</a></div></footer>
+</body>
+</html>

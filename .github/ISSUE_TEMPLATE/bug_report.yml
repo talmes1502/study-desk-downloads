@@ -1,0 +1,27 @@
+name: Report a problem
+description: Tell us what is not working in Study Desk.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Do not attach your database, course files, passwords or API keys."
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened, and how can we reproduce it?
+      description: Include what you expected to happen and the steps that led to the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version and operating system
+      placeholder: "For example: Study Desk 0.2.0, macOS, Apple silicon"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or other context (optional)
+      description: Remove personal information first.
