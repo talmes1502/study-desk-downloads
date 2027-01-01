@@ -1,24 +1,24 @@
 {
-  "version": "0.2.13",
-  "release_url": "https://github.com/talmes1502/study-desk-downloads/releases/tag/v0.2.13",
+  "version": "0.2.14",
+  "release_url": "https://github.com/talmes1502/study-desk-downloads/releases/tag/v0.2.14",
   "platforms": {
     "macos-arm64": {
       "filename": "Talmes1502.StudyDesk-macos-arm64-Setup.pkg",
-      "size": 442707322,
+      "size": 442732057,
       "format": "pkg",
-      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.13/Talmes1502.StudyDesk-macos-arm64-Setup.pkg"
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.14/Talmes1502.StudyDesk-macos-arm64-Setup.pkg"
     },
     "macos-x64": {
       "filename": "Talmes1502.StudyDesk-macos-x64-Setup.pkg",
-      "size": 479999256,
+      "size": 480034966,
       "format": "pkg",
-      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.13/Talmes1502.StudyDesk-macos-x64-Setup.pkg"
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.14/Talmes1502.StudyDesk-macos-x64-Setup.pkg"
     },
     "windows-x64": {
       "filename": "Talmes1502.StudyDesk-windows-x64-Setup.exe",
-      "size": 555864746,
+      "size": 555905010,
       "format": "exe",
-      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.13/Talmes1502.StudyDesk-windows-x64-Setup.exe"
+      "url": "https://github.com/talmes1502/study-desk-downloads/releases/download/v0.2.14/Talmes1502.StudyDesk-windows-x64-Setup.exe"
     }
   }
 }
